@@ -14,8 +14,8 @@ export type CheckoutFormValues = z.infer<typeof checkoutSchema>;
 export const createProductSchema = z.object({
   title: z.string().trim().min(2, "Назва має містити щонайменше 2 символи"),
   description: z.string().trim().min(5, "Додайте короткий опис товару"),
-  price: z.coerce
-    .number({ invalid_type_error: "Вкажіть числову ціну" })
+  price: z
+    .number({ message: "Вкажіть числову ціну" })
     .positive("Ціна має бути більшою за 0"),
   category: z.string().trim().min(1, "Оберіть категорію"),
   brand: z.string().trim().min(1, "Вкажіть бренд"),
