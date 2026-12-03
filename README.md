@@ -1,32 +1,18 @@
-# React + TypeScript + Vite
+# Mini Shop
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Навчальний SPA-застосунок інтернет-магазину, реалізований як фінальний проєкт курсу React.
 
-Currently, two official plugins are available:
+## Предметна область
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Mini Shop** — каталог товарів із публічного API [DummyJSON](https://dummyjson.com). Реалізовано перегляд каталогу з пошуком, фільтрацією за категоріями, сортуванням, пагінацією, детальну сторінку товару з prefetching при наведенні, кошик та обрані товари, форму оформлення замовлення, форму додавання нового товару та перемикання світлої/темної теми.
 
-## React Compiler
+## Deployed Version
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- GitHub Pages: `https://anhelina-kuzmich.github.io/mini-shop/`
 
-## Expanding the Oxlint configuration
+## Інструкція запуску
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
